@@ -21,7 +21,7 @@ This portfolio case study is based on the original open-source project by [TobyT
 The original implementation, analytical findings and MIT license are retained for educational purposes.
 
 ---
-**Live dashboard:** https://tobyty.github.io/ecommerce-analytics-olist/ · **Data:** Olist Brazilian E-Commerce public dataset, 97,905 real orders, Jan 2017 to Aug 2018
+**Live dashboard:** https://aishwaryashirahatti.github.io/Ecommerce-Sales-Customer-Analytics/ · **Data:** Olist Brazilian E-Commerce public dataset, 97,905 real orders, Jan 2017 to Aug 2018
 
 > **Headline: growth has stalled because the business only acquires.** Jan-Aug revenue grew 138% year on year,
 > but the 2018 monthly run-rate is flat (May-Aug averaged R$896k a month against
